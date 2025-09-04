@@ -1,0 +1,20 @@
+// Pages exports
+export { default as Dashboard } from './Dashboard.jsx';
+export { default as Login } from './Login.jsx';
+export { default as ForgotPassword } from './ForgotPassword.jsx';
+export { default as ResetPassword } from './ResetPassword.jsx';
+export { default as ChangePassword } from './ChangePassword.jsx';
+export { default as AddUserPage } from './AddUserPage.jsx';
+export { default as GenerateUserPage } from './GenerateUserPage.jsx';
+export { default as UserManagement } from './UserManagement.jsx';
+export { default as TemplateCategoriesList } from './TemplateCategoriesList.jsx';
+export { default as TemplateCategoryCreate } from './TemplateCategoryCreate.jsx';
+export { default as TemplateCategoryDetail } from './TemplateCategoryDetail.jsx';
+export { default as TemplateCategoryEdit } from './TemplateCategoryEdit.jsx';
+export { default as TemplatePermissionsList } from './TemplatePermissionsList.jsx';
+export { default as TemplatePermissionCreate } from './TemplatePermissionCreate.jsx';
+export { default as TemplatePermissionDetail } from './TemplatePermissionDetail.jsx';
+export { default as UserTemplatePermissions } from './UserTemplatePermissions.jsx';
+export { default as GroupTemplatePermissions } from './GroupTemplatePermissions.jsx';
+export { default as GroupTemplatePermissionsAssign } from './GroupTemplatePermissionsAssign.jsx';
+export { default as UserTemplatePermissionsAssign } from './UserTemplatePermissionsAssign.jsx';
