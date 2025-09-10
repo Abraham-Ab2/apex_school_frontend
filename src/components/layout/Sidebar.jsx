@@ -162,6 +162,14 @@ const Sidebar = ({ isOpen, onClose }) => {
       'delete-church': '/churches',
       'view-churches': '/churches',
 
+      // Schools
+      'schools': '/schools',
+      'school-management': '/schools',
+      'add-school': '/schools/add',
+      'edit-school': '/schools/edit',
+      'delete-school': '/schools',
+      'view-schools': '/schools',
+
       // Households
       'households': '/households',
       'household-management': '/households',
@@ -337,6 +345,27 @@ const Sidebar = ({ isOpen, onClose }) => {
             </button>
           </div>
 
+
+          {/* Permission-based Navigation */}
+          {/* Quick Access: force Schools visible for staff/admins even if permissions not yet configured */}
+          {user?.is_superuser || user?.is_staff ? (
+            <div className="mb-3">
+              <button
+                onClick={() => navigate('/schools')}
+                className={`${baseItemClasses} ${isActiveRoute('/schools') ? activeItemClasses : inactiveItemClasses}`}
+                title="Manage Schools"
+                aria-current={isActiveRoute('/schools') ? 'page' : undefined}
+              >
+                <ReactIcon 
+                  className={'fas fa-school'}
+                  iconClassName={`w-4 h-4 text-center mr-3 transition-colors ${
+                    isActiveRoute('/schools') ? 'text-white' : 'text-blue-200 group-hover:text-white'
+                  }`}
+                />
+                <span className="flex-1 text-left font-semibold">Schools</span>
+              </button>
+            </div>
+          ) : null}
 
           {/* Permission-based Navigation */}
           {loading ? (

@@ -8,6 +8,7 @@ export { reportsAPI } from './reports.js';
 export { churchesAPI } from './churches.js';
 export { householdsAPI } from './households.js';
 export { educationLevelsAPI } from './educationLevels.js';
+export { schoolsAPI } from './schools.js';
 
 // Default export - maintains backward compatibility with existing imports
 import api from './index.js';

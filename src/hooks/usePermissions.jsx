@@ -225,6 +225,14 @@ export const usePermissionNavigation = () => {
       'delete-church': '/churches',
       'view-churches': '/churches',
 
+      // Schools
+      'schools': '/schools',
+      'school-management': '/schools',
+      'add-school': '/schools/add',
+      'edit-school': '/schools/edit',
+      'delete-school': '/schools',
+      'view-schools': '/schools',
+
       // Households
       'households': '/households',
       'household-management': '/households',
