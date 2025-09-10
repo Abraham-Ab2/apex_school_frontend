@@ -73,6 +73,12 @@ export const ROUTES = {
   CHURCHES_EDIT: '/churches/edit/:id',
   CHURCHES_DETAIL: '/churches/detail/:id',
 
+  // Schools
+  SCHOOLS: '/schools',
+  SCHOOLS_ADD: '/schools/add',
+  SCHOOLS_EDIT: '/schools/edit/:id',
+  SCHOOLS_DETAIL: '/schools/detail/:id',
+
   // Households
   HOUSEHOLDS: '/households',
   HOUSEHOLDS_ADD: '/households/add',
@@ -147,6 +153,12 @@ export const ROUTE_GROUPS = {
     ROUTES.CHURCHES_ADD,
     ROUTES.CHURCHES_EDIT,
     ROUTES.CHURCHES_DETAIL,
+  ],
+  SCHOOLS: [
+    ROUTES.SCHOOLS,
+    ROUTES.SCHOOLS_ADD,
+    ROUTES.SCHOOLS_EDIT,
+    ROUTES.SCHOOLS_DETAIL,
   ],
   HOUSEHOLDS: [
     ROUTES.HOUSEHOLDS,

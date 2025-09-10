@@ -9,6 +9,10 @@ import ChurchesList from '../pages/ChurchesList.jsx';
 import ChurchAdd from '../pages/ChurchAdd.jsx';
 import ChurchEdit from '../pages/ChurchEdit.jsx';
 import ChurchDetail from '../pages/ChurchDetail.jsx';
+import SchoolsList from '../pages/SchoolsList.jsx';
+import SchoolAdd from '../pages/SchoolAdd.jsx';
+import SchoolEdit from '../pages/SchoolEdit.jsx';
+import SchoolDetail from '../pages/SchoolDetail.jsx';
 import HouseholdsList from '../pages/HouseholdsList.jsx';
 import HouseHoldAdd from '../pages/HouseHoldAdd.jsx';
 import HouseHoldEdit from '../pages/HouseHoldEdit.jsx';
@@ -261,6 +265,23 @@ export const AppRoutes = () => {
       <Route
         path={ROUTES.CHURCHES_DETAIL}
         element={createProtectedElement(<ChurchDetail />)}
+      />
+      {/* Schools */}
+      <Route
+        path={ROUTES.SCHOOLS}
+        element={createProtectedElement(<SchoolsList />)}
+      />
+      <Route
+        path={ROUTES.SCHOOLS_ADD}
+        element={createProtectedElement(<SchoolAdd />)}
+      />
+      <Route
+        path={ROUTES.SCHOOLS_EDIT}
+        element={createProtectedElement(<SchoolEdit />)}
+      />
+      <Route
+        path={ROUTES.SCHOOLS_DETAIL}
+        element={createProtectedElement(<SchoolDetail />)}
       />
       {/* Households */}
       <Route
