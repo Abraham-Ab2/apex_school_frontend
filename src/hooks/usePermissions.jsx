@@ -233,29 +233,29 @@ export const usePermissionNavigation = () => {
       'delete-school': '/schools',
       'view-schools': '/schools',
 
-  // Academic Years
-  'academic-years': '/academic-years',
-  'academic-year-management': '/academic-years',
-  'add-academic-year': '/academic-years/add',
-  'edit-academic-year': '/academic-years/edit',
-  'delete-academic-year': '/academic-years',
-  'view-academic-years': '/academic-years',
+      // Academic Years
+      'academic-years': '/academic-years',
+      'academic-year-management': '/academic-years',
+      'add-academic-year': '/academic-years/add',
+      'edit-academic-year': '/academic-years/edit',
+      'delete-academic-year': '/academic-years',
+      'view-academic-years': '/academic-years',
 
-  // Terms
-  'terms': '/terms',
-  'term-management': '/terms',
-  'add-term': '/terms/add',
-  'edit-term': '/terms/edit',
-  'delete-term': '/terms',
-  'view-terms': '/terms',
+      // Terms
+      'terms': '/terms',
+      'term-management': '/terms',
+      'add-term': '/terms/add',
+      'edit-term': '/terms/edit',
+      'delete-term': '/terms',
+      'view-terms': '/terms',
 
-  // Holidays
-  'holidays': '/holidays',
-  'holiday-management': '/holidays',
-  'add-holiday': '/holidays/add',
-  'edit-holiday': '/holidays/edit',
-  'delete-holiday': '/holidays',
-  'view-holidays': '/holidays',
+      // Holidays
+      'holidays': '/holidays',
+      'holiday-management': '/holidays',
+      'add-holiday': '/holidays/add',
+      'edit-holiday': '/holidays/edit',
+      'delete-holiday': '/holidays',
+      'view-holidays': '/holidays',
 
       // Households
       'households': '/households',
