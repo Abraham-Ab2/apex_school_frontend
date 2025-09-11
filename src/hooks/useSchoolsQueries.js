@@ -5,7 +5,7 @@ export const schoolKeys = {
   all: ['schools'],
   list: (params) => ['schools', 'list', params || {}],
   detail: (id) => ['schools', 'detail', id],
-  choices: ['schools', 'choices']
+  choices: (params) => ['schools', 'choices', params || {}]
 };
 
 export function useSchoolsList(params) {
@@ -53,5 +53,13 @@ export function useDeleteSchool() {
     onSuccess: () => {
       qc.invalidateQueries({ queryKey: schoolKeys.list() });
     }
+  });
+}
+
+export function useSchoolChoices(params) {
+  return useQuery({
+    queryKey: schoolKeys.choices(params),
+    queryFn: () => schoolsAPI.choices(params),
+    staleTime: 300_000,
   });
 }
