@@ -47,6 +47,10 @@ const Sidebar = ({ isOpen, onClose }) => {
       { parent: '/orders', children: ['/orders/add', '/orders/edit'] },
       { parent: '/sales', children: ['/sales/add', '/sales/edit'] },
       { parent: '/inventory', children: ['/inventory/add', '/inventory/edit'] },
+      // Academic core
+      { parent: '/academic-years', children: ['/academic-years/add', '/academic-years/edit'] },
+      { parent: '/terms', children: ['/terms/add', '/terms/edit'] },
+      { parent: '/holidays', children: ['/holidays/add', '/holidays/edit'] },
     ];
     
     // Check if current path is a child route that should not activate its parent
@@ -184,7 +188,31 @@ const Sidebar = ({ isOpen, onClose }) => {
       'add-education-level': '/education-levels/add',
       'edit-education-level': '/education-levels/edit',
       'delete-education-level': '/education-levels',
-      'view-education-levels': '/education-levels'
+  'view-education-levels': '/education-levels',
+
+  // Academic Years
+  'academic-years': '/academic-years',
+  'academic-year-management': '/academic-years',
+  'add-academic-year': '/academic-years/add',
+  'edit-academic-year': '/academic-years/edit',
+  'delete-academic-year': '/academic-years',
+  'view-academic-years': '/academic-years',
+
+  // Terms
+  'terms': '/terms',
+  'term-management': '/terms',
+  'add-term': '/terms/add',
+  'edit-term': '/terms/edit',
+  'delete-term': '/terms',
+  'view-terms': '/terms',
+
+  // Holidays
+  'holidays': '/holidays',
+  'holiday-management': '/holidays',
+  'add-holiday': '/holidays/add',
+  'edit-holiday': '/holidays/edit',
+  'delete-holiday': '/holidays',
+  'view-holidays': '/holidays'
     };
     
     const permissionKey = permission.component_name || permission.url_name;
@@ -489,6 +517,24 @@ const Sidebar = ({ isOpen, onClose }) => {
                           {permissions.map((permission) => {
                             const permissionRoute = getPermissionRoute(permission);
                             const isActive = isActiveRoute(permissionRoute);
+                            // Render each permission as a clickable sub-item button
+                            return (
+                              <button
+                                key={permission.id || permission.url_name || permission.component_name}
+                                onClick={() => handleNavigation(permission)}
+                                className={`${baseSubItemClasses} ${isActive ? activeSubItemClasses : inactiveSubItemClasses}`}
+                                title={permission.label}
+                                aria-current={isActive ? 'page' : undefined}
+                             >
+                                <ReactIcon
+                                  className={permission.icon_class || 'fas fa-circle'}
+                                  iconClassName={`w-3.5 h-3.5 text-center mr-2.5 transition-colors ${
+                                    isActive ? 'text-white' : 'text-blue-200 group-hover:text-white'
+                                  }`}
+                                />
+                                <span className="flex-1 text-left">{permission.label}</span>
+                              </button>
+                            );
                             
                             return (
                               <button

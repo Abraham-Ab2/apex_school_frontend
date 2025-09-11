@@ -79,6 +79,22 @@ export const ROUTES = {
   SCHOOLS_EDIT: '/schools/edit/:id',
   SCHOOLS_DETAIL: '/schools/detail/:id',
 
+  // Academic core
+  ACADEMIC_YEARS: '/academic-years',
+  ACADEMIC_YEARS_ADD: '/academic-years/add',
+  ACADEMIC_YEARS_EDIT: '/academic-years/edit/:id',
+  ACADEMIC_YEARS_DETAIL: '/academic-years/detail/:id',
+
+  TERMS: '/terms',
+  TERMS_ADD: '/terms/add',
+  TERMS_EDIT: '/terms/edit/:id',
+  TERMS_DETAIL: '/terms/detail/:id',
+
+  HOLIDAYS: '/holidays',
+  HOLIDAYS_ADD: '/holidays/add',
+  HOLIDAYS_EDIT: '/holidays/edit/:id',
+  HOLIDAYS_DETAIL: '/holidays/detail/:id',
+
   // Households
   HOUSEHOLDS: '/households',
   HOUSEHOLDS_ADD: '/households/add',
@@ -171,5 +187,23 @@ export const ROUTE_GROUPS = {
     ROUTES.EDUCATION_LEVELS_CREATE,
     ROUTES.EDUCATION_LEVELS_EDIT,
     ROUTES.EDUCATION_LEVELS_DETAIL,
+  ],
+  ACADEMIC_YEARS: [
+    ROUTES.ACADEMIC_YEARS,
+    ROUTES.ACADEMIC_YEARS_ADD,
+    ROUTES.ACADEMIC_YEARS_EDIT,
+    ROUTES.ACADEMIC_YEARS_DETAIL,
+  ],
+  TERMS: [
+    ROUTES.TERMS,
+    ROUTES.TERMS_ADD,
+    ROUTES.TERMS_EDIT,
+    ROUTES.TERMS_DETAIL,
+  ],
+  HOLIDAYS: [
+    ROUTES.HOLIDAYS,
+    ROUTES.HOLIDAYS_ADD,
+    ROUTES.HOLIDAYS_EDIT,
+    ROUTES.HOLIDAYS_DETAIL,
   ],
 };

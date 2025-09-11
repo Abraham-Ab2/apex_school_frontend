@@ -21,6 +21,18 @@ import EducationLevelsList from '../pages/EducationLevelsList.jsx';
 import EducationLevelCreate from '../pages/EducationLevelCreate.jsx';
 import EducationLevelEdit from '../pages/EducationLevelEdit.jsx';
 import EducationLevelDetail from '../pages/EducationLevelDetail.jsx';
+import AcademicYearsList from '../pages/AcademicYearsList.jsx';
+import AcademicYearAdd from '../pages/AcademicYearAdd.jsx';
+import AcademicYearEdit from '../pages/AcademicYearEdit.jsx';
+import AcademicYearDetail from '../pages/AcademicYearDetail.jsx';
+import TermsList from '../pages/TermsList.jsx';
+import TermAdd from '../pages/TermAdd.jsx';
+import TermEdit from '../pages/TermEdit.jsx';
+import TermDetail from '../pages/TermDetail.jsx';
+import HolidaysList from '../pages/HolidaysList.jsx';
+import HolidayAdd from '../pages/HolidayAdd.jsx';
+import HolidayEdit from '../pages/HolidayEdit.jsx';
+import HolidayDetail from '../pages/HolidayDetail.jsx';
 import GroupsList from '../pages/GroupsList.jsx';
 import GroupEdit from '../pages/GroupEdit.jsx';
 import UserLogs from '../pages/UserLogs.jsx';
@@ -316,6 +328,56 @@ export const AppRoutes = () => {
       <Route
         path={ROUTES.EDUCATION_LEVELS_DETAIL}
         element={createProtectedElement(<EducationLevelDetail />)}
+      />
+
+      {/* Academic Core */}
+      <Route
+        path={ROUTES.ACADEMIC_YEARS}
+        element={createProtectedElement(<AcademicYearsList />)}
+      />
+      <Route
+        path={ROUTES.ACADEMIC_YEARS_ADD}
+        element={createProtectedElement(<AcademicYearAdd />)}
+      />
+      <Route
+        path={ROUTES.ACADEMIC_YEARS_EDIT}
+        element={createProtectedElement(<AcademicYearEdit />)}
+      />
+      <Route
+        path={ROUTES.ACADEMIC_YEARS_DETAIL}
+        element={createProtectedElement(<AcademicYearDetail />)}
+      />
+      <Route
+        path={ROUTES.TERMS}
+        element={createProtectedElement(<TermsList />)}
+      />
+      <Route
+        path={ROUTES.TERMS_ADD}
+        element={createProtectedElement(<TermAdd />)}
+      />
+      <Route
+        path={ROUTES.TERMS_EDIT}
+        element={createProtectedElement(<TermEdit />)}
+      />
+      <Route
+        path={ROUTES.TERMS_DETAIL}
+        element={createProtectedElement(<TermDetail />)}
+      />
+      <Route
+        path={ROUTES.HOLIDAYS}
+        element={createProtectedElement(<HolidaysList />)}
+      />
+      <Route
+        path={ROUTES.HOLIDAYS_ADD}
+        element={createProtectedElement(<HolidayAdd />)}
+      />
+      <Route
+        path={ROUTES.HOLIDAYS_EDIT}
+        element={createProtectedElement(<HolidayEdit />)}
+      />
+      <Route
+        path={ROUTES.HOLIDAYS_DETAIL}
+        element={createProtectedElement(<HolidayDetail />)}
       />
       
       {/* Catch all route - redirect to login */}
